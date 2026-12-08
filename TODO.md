@@ -1,0 +1,7 @@
+- [] create the connection to load rent data from imovelweb (aluguel api)
+- [] Add unit tests
+- [X] Add stop policy, if page doesnt return any data stops from continuing https requests.
+- [X] break runner.py function into smaller chunks
+- [X] Organize code in subfolders.
+- [X] Send json files to s3.
+- [X] Save data in duckdb.
